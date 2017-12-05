@@ -185,12 +185,12 @@ void fail() {
 
 Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD website first. You can build your own circuits and simulate them here: [TinkerCAD](https://www.tinkercad.com)
 
-Now we'll show you how to build the circuit step by step. First, we'll start off with just a simple LED and button setup. 
+Now we'll show you how to build the circuit step by step. First, we'll start off with just a simple LED and button setup. As you can see, the LEDs will be using the 330 ohm resistors whereas the buttons will be using the 10K ones. Just ground them and get power from the 5V as shown. You can test your setup by running a simple LED and button code.
 ![](https://i.imgur.com/Rf6iROC.png)
 
 ***
 
-**Issues:**
+**Issues/Conclusion:**
 
 For the project we started with a model that was made and ran perfectly on TinkerCAD. The circuitry was then built on the physical Arduino. The code was put into the sketch IDE, but there were many errors that resulted from the compiling. The way to fix the errors was to create a whole new file and copy and paste the code over to it. For most cases this solved the issues.
 Seeing that the code worked on TinkerCAD we decided to go back to the original design and code and start fresh with a new file for the code. For some reason this decided to work.
