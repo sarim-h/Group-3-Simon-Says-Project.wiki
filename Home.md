@@ -169,3 +169,6 @@ void fail() {
 
 }
 ```
+
+**Final Simon Says Schematic:**
+
