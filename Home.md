@@ -192,5 +192,6 @@ Now we'll show you how to build the circuit step by step. First, we'll start off
 
 **Issues/Conclusion:**
 
-For the project we started with a model that was made and ran perfectly on TinkerCAD. The circuitry was then built on the physical Arduino. The code was put into the sketch IDE, but there were many errors that resulted from the compiling. The way to fix the errors was to create a whole new file and copy and paste the code over to it. For most cases this solved the issues.
+For the project we started with a model that was made and ran perfectly on TinkerCAD. The circuitry was then built on the physical Arduino. The code was put into the sketch IDE, but there were many errors that resulted from the code compiling. The code was changed many times and so was the circuitry due to undefined behavior from the Arduino. The way to fix the errors was to create a whole new file and copy and paste the code over to it. For most cases this solved the issues. At this point the past code we used and edits had become a bit hard to track.
+
 Seeing that the code worked on TinkerCAD we decided to go back to the original design and code and start fresh with a new file for the code. For some reason this decided to work.
