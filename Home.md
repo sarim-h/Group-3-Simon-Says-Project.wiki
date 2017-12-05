@@ -178,6 +178,7 @@ void fail() {
 
 **Final Simon Says Schematic:**
 
+![](https://i.imgur.com/zx2cYi1.png)
 
 ***
 
@@ -187,6 +188,9 @@ Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD
 
 Now we'll show you how to build the circuit step by step. First, we'll start off with just a simple LED and button setup. As you can see, the LEDs will be using the 330 ohm resistors whereas the buttons will be using the 10K ones. Just ground them and get power from the 5V as shown. You can test your setup by running a simple LED and button code.
 ![](https://i.imgur.com/Rf6iROC.png)
+
+Now that you have that part working, add the remaining LEDs and buttons to the circuit as well. We color-coded the wires for your convenience so that you can see which components the wires correspond to. The LED and their buttons have the same color as them, 
+![](https://i.imgur.com/lVilv2Q.png)
 
 ***
 
