@@ -184,3 +184,6 @@ void fail() {
 **TinkerCAD screenshots and instructions:**
 
 Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD website first. You can build your own circuits and simulate them here: [TinkerCAD](https://www.tinkercad.com)
+
+Now we'll show you how to build the circuit step by step. First, we'll start off with just a simple LED and button setup. 
+![](https://i.imgur.com/Rf6iROC.png)
