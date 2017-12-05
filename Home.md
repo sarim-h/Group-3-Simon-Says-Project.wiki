@@ -183,4 +183,4 @@ void fail() {
 
 **TinkerCAD screenshots and instructions:**
 
-Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD website first. You can build your own circuits and simulate them here: [TinkerCAD](www.tinkercad.com)
+Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD website first. You can build your own circuits and simulate them here: [TinkerCAD](https://www.tinkercad.com)
