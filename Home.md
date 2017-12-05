@@ -178,6 +178,8 @@ void fail() {
 
 **Final Simon Says Schematic:**
 
+This is a schematic of the final circuit we had for the Arduino-based Simon Says game.
+
 ![](https://i.imgur.com/zx2cYi1.png)
 
 ***
@@ -189,8 +191,13 @@ Before we built our Simon Says Arduino game, we ran simulations on the TinkerCAD
 Now we'll show you how to build the circuit step by step. First, we'll start off with just a simple LED and button setup. As you can see, the LEDs will be using the 330 ohm resistors whereas the buttons will be using the 10K ones. Just ground them and get power from the 5V as shown. You can test your setup by running a simple LED and button code.
 ![](https://i.imgur.com/Rf6iROC.png)
 
-Now that you have that part working, add the remaining LEDs and buttons to the circuit as well. We color-coded the wires for your convenience so that you can see which components the wires correspond to. The LED and their buttons have the same color as them, 
+
+Now that you have that part working, add the remaining LEDs and buttons to the circuit as well. We color-coded the wires for your convenience so that you can see which components the wires correspond to. The LED and their buttons have the same color as them, the brown represents ground and black is for power. You can move the components around as you wish on your breadboard as long as they are connected properly. You don't need to use the same pins we did either -- just remember to change that part in the code if you do.
 ![](https://i.imgur.com/lVilv2Q.png)
+
+
+Last thing you need to do is add the Piezo buzzer (wires color-coded pink). Like I said before, you can choose to have different pins for it as long as you connect it properly. You can build a simple circuit with just the buzzer to test if it works or not first. Just have it connected to a pin and ground it, then write code for it to produce some tone. We tested each component we had before implementing the final version of the game. That's how our circuit looked but you can design it differently if you want as long as you make the right connections for the components. Now all you have to do is upload the code to your Arduino from the Sketch IDE and you're good to go!
+![](https://i.imgur.com/pycmP01.png)
 
 ***
 
