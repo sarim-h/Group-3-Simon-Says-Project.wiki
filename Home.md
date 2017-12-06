@@ -202,11 +202,17 @@ Last thing you need to do is add the Piezo buzzer (wires color-coded pink). Like
 
 ![](https://i.imgur.com/pycmP01.png)
 
+
+![](https://i.imgur.com/2Pd3KeT.jpg)
+
+
 ***
 
 **Issues/Troubleshooting:**
 
 For the project we started with a model that ran perfectly on TinkerCAD. The circuitry was then built on the physical Arduino + breadboard. We transferred the code to the sketch IDE as is, but the runtime results were different. While it ran perfectly fine on TinkerCAD, our physical version kept the Red LED lit up in sync with the digital built-in one. We changed the code a few times and ended up with different variations that still ran perfectly on TinkerCAD but produced different results with our actual circuit. We noticed there was something weird going on with the compiling part of it. It would sometimes give an compile/upload error on the same exact code that had compiled previously. We figured it must have something to do with the port connection. We took everything apart and built it again from scratch. We also reinstalled the Sketch IDE and that might have fixed our port issue. Our original code then ended up working on the physical Arduino circuit as well. If you run into any similar issues, test each component first like I mentioned above so you can rule them out as the cause and then make sure all your wires + components are connected properly. If you have any port/uploading issues, try reinstalling the software. Hopefully this helps!
+
+***
 
 **Conclusion:**
 
